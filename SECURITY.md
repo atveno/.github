@@ -5,8 +5,14 @@ consensus, block validation, funds or node availability, report it privately.
 Do not open a public issue, and do not post details in community channels or on
 social media.
 
-Email [support@atveno.com](mailto:support@atveno.com) with "Security" in the
-subject line.
+Use either of these:
+
+- **GitHub:** open a private report for
+  [atveno-miner](https://github.com/atveno/atveno-miner/security/advisories/new),
+  or for [anything else](https://github.com/atveno/.github/security/advisories/new).
+  Only you and the maintainers can read it.
+- **Email:** write to [support@atveno.com](mailto:support@atveno.com) with
+  "Security" in the subject line.
 
 ## What to include
 
