@@ -27,11 +27,21 @@ Atveno is an independent Layer 1 blockchain with its own proof-of-work consensus
 
 | I want to | Start with | Go deeper |
 | :--- | :--- | :--- |
-| Deploy a contract | [Quickstart](https://docs.atveno.ai/en/build) | [EVM Compatibility](https://docs.atveno.ai/en/build/differences), [JSON-RPC](https://docs.atveno.ai/en/reference) |
+| Deploy a contract | [Quickstart](https://docs.atveno.ai/en/build) | [Example code](https://github.com/atveno/examples), [EVM Compatibility](https://docs.atveno.ai/en/build/differences), [JSON-RPC](https://docs.atveno.ai/en/reference) |
 | Mine on a GPU or CPU | [atveno-miner](https://github.com/atveno/atveno-miner) | [Mining Overview](https://docs.atveno.ai/en/nodes) |
 | Contribute NVIDIA GPUs | [Apply to Compute Pioneers](https://atveno.ai/pioneer/apply) | [About the pilot](https://docs.atveno.ai/en/nodes/compute-pioneer) |
 | Understand the protocol | [Architecture Overview](https://docs.atveno.ai/en/learn) | [Technical Design](https://docs.atveno.ai/en/intro/design), [Whitepaper](https://atveno.ai/whitepaper) |
-| Build with an AI assistant | [Use the docs with AI](https://docs.atveno.ai/en/build/ai) | [llms.txt](https://docs.atveno.ai/llms.txt) |
+| Build with an AI assistant | [Atveno MCP server](https://github.com/atveno/atveno-mcp) | [Use the docs with AI](https://docs.atveno.ai/en/build/ai), [llms.txt](https://docs.atveno.ai/llms.txt) |
+
+## Repositories
+
+| Repository | What you find there |
+| :--- | :--- |
+| [atveno-miner](https://github.com/atveno/atveno-miner) | The miner for NVIDIA GPUs, ready to run on Linux. The Mac version uses the CPU only |
+| [examples](https://github.com/atveno/examples) | Small, complete programs for viem, ethers and Foundry, and a page that connects a wallet |
+| [atveno-mcp](https://github.com/atveno/atveno-mcp) | Connects AI tools to the docs and the chain. It never asks for a private key |
+| [docs](https://github.com/atveno/docs) | The text of the documentation, in English and Traditional Chinese |
+| [brand-kit](https://github.com/atveno/brand-kit) | Logos, colors and banners, and the rules for using them |
 
 ## Testnet
 
@@ -65,10 +75,10 @@ Application-level AI services are planned and not available yet. [Vision & Roadm
 
 - **Chat:** [Discord](https://discord.com/invite/aCuKY5AUte), [Telegram](https://t.me/+-R7ioP6XKeRkYjc9)
 - **Updates:** [X](https://x.com/atveno_labs), [Medium](https://medium.com/@atveno), [YouTube](https://www.youtube.com/@atvenolabs)
-- **Feedback:** [Report a bug](https://docs.atveno.ai/en/participate/bug-reports), [suggest an improvement](https://docs.atveno.ai/en/participate/feedback)
+- **Feedback:** [Report a bug](https://docs.atveno.ai/en/participate/bug-reports), [suggest an improvement](https://docs.atveno.ai/en/participate/feedback), [correct the docs](https://github.com/atveno/docs#fix-a-mistake)
 
 ## Security
 
 Report vulnerabilities privately, as described in the [security policy](https://github.com/atveno/.github/blob/main/SECURITY.md).
 
-Download Atveno software only from [github.com/atveno](https://github.com/atveno). The team will never ask for your private keys or recovery phrase, or ask you to send funds.
+Download Atveno software only from [github.com/atveno](https://github.com/atveno). The MCP server is also on npm, as [`@atveno/mcp`](https://www.npmjs.com/package/@atveno/mcp). The team will never ask for your private keys or recovery phrase, or ask you to send funds.
